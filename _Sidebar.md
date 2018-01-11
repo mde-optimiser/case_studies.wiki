@@ -5,4 +5,8 @@
 
 **Case Studies**
 * [[Class Responsability Assignment]]
-* [[The Next Release Problem]]
+* [[Optimal Service Compositions]]
+* [[Software Module Clustering as a MOOP]]
+* [[Optimal Satellite Payload Selection]]
+* [[Runtime Infrastructure Optimisation in Cloud IaaS]]
+
