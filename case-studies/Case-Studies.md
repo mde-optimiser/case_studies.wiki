@@ -1,6 +1,7 @@
 This page contains a list of case studies that we plan on solving using MDEO.
 
 1. [Class Responsability Assignment Case for the Transformation Tool contest 2016](https://github.com/martin-fleck/cra-ttc2016)
+1. [Class Responsability Assignment Case for the Transformation Tool contest 2016](cra/Home.md)
 
 2. [The Multi-Objective Next Release Problem](https://dl.acm.org/citation.cfm?id=1277179)
 
