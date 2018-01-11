@@ -5,6 +5,7 @@ The Class Responsability Assignment case has been proposed in the Transformation
 # Publications
 
 [The Class Responsibility Assignment Case](http://ceur-ws.org/Vol-1758/paper1.pdf)
+
 [Transformation Tool Contest Proceedings](http://ceur-ws.org/Vol-1758/)
 
 # Solutions
