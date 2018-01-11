@@ -5,3 +5,4 @@
 
 **Case Studies**
 * [[Class Responsability Assignment]]
+* [[The Next Release Problem]]
