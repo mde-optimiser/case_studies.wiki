@@ -14,3 +14,4 @@ A number of proposed solutions have been included in the Transformation Tool Con
 
 ## MDEOptimiser
 
+A solution to the case study implemented using MDEOptimiser can be found in this repository [here](https://github.com/mde-optimiser/case_studies/tree/master/class-responsability-assignment/mdeo).
